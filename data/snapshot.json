@@ -2858,42 +2858,47 @@
  },
  "plan": [
   {
-   "meal": "Turkey and sweet potato chili with black beans",
+   "meal": "Slow-cooker pulled pork bowls with roasted potatoes and Brussels sprouts",
    "slot": "batch main",
    "status": "proposed"
   },
   {
-   "meal": "Turkey shepherd's pie with carrots, peas, mashed potato top",
+   "meal": "Tuscan sausage, potato and kale soup",
    "slot": "batch main",
    "status": "proposed"
   },
   {
-   "meal": "Honey-soy chicken with farro, spinach, roasted carrots",
+   "meal": "Gochujang ground pork rice bowls with roasted broccoli and carrots",
    "slot": "batch main",
    "status": "proposed"
   },
   {
-   "meal": "Yogurt-marinated chicken over hummus with roasted potatoes, carrots, Brussels sprouts",
+   "meal": "Honey-garlic pork tenderloin with roasted potatoes and carrots",
    "slot": "batch main",
    "status": "proposed"
   },
   {
-   "meal": "Chicken shawarma bowls with roasted potatoes and cucumber yogurt sauce",
+   "meal": "Lasagna soup with Italian sausage and ricotta",
    "slot": "batch main",
    "status": "proposed"
   },
   {
-   "meal": "Turkey meatballs in marinara with roasted baby potatoes and broccoli",
+   "meal": "Swedish turkey meatballs over mashed potatoes",
    "slot": "batch main",
    "status": "proposed"
   },
   {
-   "meal": "Smoked turkey sausage, white bean and kale skillet with roasted potatoes",
+   "meal": "Slow-cooker pork ragu over polenta or pappardelle",
    "slot": "batch main",
    "status": "proposed"
   },
   {
-   "meal": "Chicken pot pie bake with biscuit top",
+   "meal": "Lemongrass pork banh mi rice bowls with quick-pickled carrots",
+   "slot": "batch main",
+   "status": "proposed"
+  },
+  {
+   "meal": "Sausage and white bean cassoulet bake with breadcrumb top",
    "slot": "batch main",
    "status": "proposed"
   },
@@ -2903,59 +2908,34 @@
    "status": "proposed"
   },
   {
-   "meal": "Cajun chicken, potato and corn hash",
-   "slot": "batch main",
-   "status": "proposed"
-  },
-  {
-   "meal": "Mexican chicken bowls with rice, chicken, peppers, black beans",
-   "slot": "batch main",
-   "status": "planned"
-  },
-  {
-   "meal": "Skillet gnocchi with spinach and fresh mozzarella",
+   "meal": "Salmon with roasted Brussels sprouts and carrots",
    "slot": "dinner",
    "status": "proposed"
   },
   {
-   "meal": "Turkey burgers with portobello caps and corn",
+   "meal": "Sausage gnocchi skillet with spinach",
    "slot": "dinner",
    "status": "proposed"
   },
   {
-   "meal": "Shakshuka with crusty bread",
+   "meal": "Pork chops with crispy smashed potatoes and green beans",
    "slot": "dinner",
    "status": "proposed"
   },
   {
-   "meal": "Grilled cheese and tomato soup",
+   "meal": "Pork fried rice with egg and frozen peas",
    "slot": "dinner",
    "status": "proposed"
   },
   {
-   "meal": "Caprese chicken with pearled couscous",
+   "meal": "Pulled pork quesadillas",
    "slot": "dinner",
    "status": "proposed"
   },
   {
-   "meal": "Red beans and rice with smoked turkey sausage",
+   "meal": "Egg, cheese and potato breakfast hash",
    "slot": "dinner",
    "status": "proposed"
-  },
-  {
-   "meal": "Butternut squash risotto",
-   "slot": "dinner",
-   "status": "proposed"
-  },
-  {
-   "meal": "Tomato soup and grilled cheese",
-   "slot": "dinner",
-   "status": "planned"
-  },
-  {
-   "meal": "Improvised",
-   "slot": "dinner",
-   "status": "planned"
   }
  ],
  "rewind": {
@@ -3023,7 +3003,7 @@
     "ghost": false,
     "last": "2026-10-11",
     "name": "Almond milk",
-    "since": "2026-11-22",
+    "since": "2026-11-29",
     "source": "photo",
     "spot": "door-left-2",
     "status": "in",
@@ -3055,7 +3035,7 @@
     "ghost": false,
     "last": "2026-11-22",
     "name": "Beer",
-    "since": "2026-11-22",
+    "since": "2026-11-29",
     "source": "photo",
     "spot": "door-left-2",
     "status": "in",
@@ -3071,9 +3051,9 @@
     "ghost": false,
     "last": "2026-10-11",
     "name": "Butter",
-    "since": "2026-11-15",
+    "since": "2026-11-29",
     "source": "photo",
-    "spot": "door-right-2",
+    "spot": "shelf-2",
     "status": "in",
     "times": 3,
     "trips": 17,
@@ -3087,7 +3067,7 @@
     "ghost": false,
     "last": null,
     "name": "Canned cocktails",
-    "since": "2026-11-22",
+    "since": "2026-11-29",
     "source": "photo",
     "spot": "shelf-1",
     "status": "in",
@@ -3199,7 +3179,7 @@
     "ghost": false,
     "last": null,
     "name": "Cold brew",
-    "since": "2026-11-15",
+    "since": "2026-11-29",
     "source": "photo",
     "spot": "shelf-2",
     "status": "in",
@@ -3215,9 +3195,9 @@
     "ghost": false,
     "last": null,
     "name": "Cream cheese",
-    "since": "2026-11-15",
+    "since": "2026-11-29",
     "source": "photo",
-    "spot": "shelf-1",
+    "spot": "shelf-2",
     "status": "in",
     "times": 0,
     "trips": 17,
@@ -3231,7 +3211,7 @@
     "ghost": false,
     "last": "2026-11-22",
     "name": "Creamer",
-    "since": "2026-11-22",
+    "since": "2026-11-29",
     "source": "photo",
     "spot": "door-left-2",
     "status": "in",
@@ -3247,9 +3227,9 @@
     "ghost": false,
     "last": "2026-11-15",
     "name": "Diet Coke",
-    "since": "2026-11-22",
+    "since": "2026-11-29",
     "source": "photo",
-    "spot": "shelf-2",
+    "spot": "shelf-3",
     "status": "in",
     "times": 5,
     "trips": 17,
@@ -3295,7 +3275,7 @@
     "ghost": false,
     "last": null,
     "name": "Gatorade",
-    "since": "2026-11-22",
+    "since": "2026-11-29",
     "source": "photo",
     "spot": "shelf-2",
     "status": "in",
@@ -3327,7 +3307,7 @@
     "ghost": false,
     "last": null,
     "name": "Hot sauce",
-    "since": "2026-11-15",
+    "since": "2026-11-29",
     "source": "photo",
     "spot": "door-right-2",
     "status": "in",
@@ -3343,7 +3323,7 @@
     "ghost": false,
     "last": "2026-11-15",
     "name": "Hummus",
-    "since": "2026-11-22",
+    "since": "2026-11-29",
     "source": "photo",
     "spot": "shelf-1",
     "status": "in",
@@ -3422,6 +3402,22 @@
     "fresh": 1.0,
     "ghost": false,
     "last": null,
+    "name": "Mayonnaise",
+    "since": "2026-11-29",
+    "source": "photo",
+    "spot": "door-right-2",
+    "status": "in",
+    "times": 0,
+    "trips": 17,
+    "usual": "0 of 17 trips"
+   },
+   {
+    "cat": "",
+    "cost": null,
+    "every": null,
+    "fresh": 1.0,
+    "ghost": false,
+    "last": null,
     "name": "NA beer",
     "since": "2026-11-15",
     "source": "photo",
@@ -3455,9 +3451,9 @@
     "ghost": false,
     "last": null,
     "name": "Olipop",
-    "since": "2026-11-22",
+    "since": "2026-11-29",
     "source": "photo",
-    "spot": "shelf-2",
+    "spot": "shelf-3",
     "status": "in",
     "times": 0,
     "trips": 17,
@@ -3544,6 +3540,38 @@
     "usual": "0 of 17 trips"
    },
    {
+    "cat": "",
+    "cost": null,
+    "every": null,
+    "fresh": 1.0,
+    "ghost": false,
+    "last": null,
+    "name": "Soup",
+    "since": "2026-11-29",
+    "source": "photo",
+    "spot": "shelf-2",
+    "status": "in",
+    "times": 0,
+    "trips": 17,
+    "usual": "0 of 17 trips"
+   },
+   {
+    "cat": "dairy",
+    "cost": 3.79,
+    "every": null,
+    "fresh": 1.0,
+    "ghost": false,
+    "last": "2026-11-08",
+    "name": "Sour cream",
+    "since": "2026-11-29",
+    "source": "photo",
+    "spot": "door-right-2",
+    "status": "in",
+    "times": 1,
+    "trips": 17,
+    "usual": "1 of 17 trips"
+   },
+   {
     "cat": "pantry",
     "cost": 4.49,
     "every": null,
@@ -3551,7 +3579,7 @@
     "ghost": false,
     "last": "2026-06-21",
     "name": "Soy sauce",
-    "since": "2026-11-22",
+    "since": "2026-11-29",
     "source": "photo",
     "spot": "door-right-2",
     "status": "in",
@@ -3602,6 +3630,22 @@
     "since": "2026-11-22",
     "source": "photo",
     "spot": "door-right-2",
+    "status": "in",
+    "times": 0,
+    "trips": 17,
+    "usual": "0 of 17 trips"
+   },
+   {
+    "cat": "",
+    "cost": null,
+    "every": null,
+    "fresh": 1.0,
+    "ghost": false,
+    "last": null,
+    "name": "Thanksgiving leftovers",
+    "since": "2026-11-29",
+    "source": "photo",
+    "spot": null,
     "status": "in",
     "times": 0,
     "trips": 17,
