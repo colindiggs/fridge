@@ -2944,47 +2944,47 @@
    "status": "proposed"
   },
   {
-   "meal": "Tuscan sausage, potato and kale soup",
+   "meal": "Slow-cooker turkey and white bean chili with salsa verde",
    "slot": "batch main",
    "status": "proposed"
   },
   {
-   "meal": "Gochujang ground pork rice bowls with roasted broccoli and carrots",
+   "meal": "Slow-cooker honey-garlic chicken thighs with potatoes and carrots",
    "slot": "batch main",
    "status": "proposed"
   },
   {
-   "meal": "Honey-garlic pork tenderloin with roasted potatoes and carrots",
-   "slot": "batch main",
-   "status": "proposed"
-  },
-  {
-   "meal": "Lasagna soup with Italian sausage and ricotta",
-   "slot": "batch main",
-   "status": "proposed"
-  },
-  {
-   "meal": "Swedish turkey meatballs over mashed potatoes",
-   "slot": "batch main",
-   "status": "proposed"
-  },
-  {
-   "meal": "Slow-cooker pork ragu over polenta or pappardelle",
-   "slot": "batch main",
-   "status": "proposed"
-  },
-  {
-   "meal": "Lemongrass pork banh mi rice bowls with quick-pickled carrots",
-   "slot": "batch main",
-   "status": "proposed"
-  },
-  {
-   "meal": "Sausage and white bean cassoulet bake with breadcrumb top",
+   "meal": "Chicken tikka masala with rice and spinach",
    "slot": "batch main",
    "status": "proposed"
   },
   {
    "meal": "Buffalo chicken mac",
+   "slot": "batch main",
+   "status": "proposed"
+  },
+  {
+   "meal": "Yogurt-marinated chicken over hummus with roasted carrots and Brussels sprouts",
+   "slot": "batch main",
+   "status": "proposed"
+  },
+  {
+   "meal": "Turkey shepherd's pie with carrots and peas, mashed potato top",
+   "slot": "batch main",
+   "status": "proposed"
+  },
+  {
+   "meal": "Baked sausage rigatoni with spinach and mozzarella",
+   "slot": "batch main",
+   "status": "proposed"
+  },
+  {
+   "meal": "Greek turkey meatballs with orzo, roasted carrots, tzatziki",
+   "slot": "batch main",
+   "status": "proposed"
+  },
+  {
+   "meal": "Teriyaki pork tenderloin rice bowls with roasted broccoli and carrots",
    "slot": "batch main",
    "status": "proposed"
   },
@@ -2999,17 +2999,17 @@
    "status": "proposed"
   },
   {
+   "meal": "Turkey burgers with portobello caps and corn",
+   "slot": "dinner",
+   "status": "proposed"
+  },
+  {
    "meal": "Pork chops with crispy smashed potatoes and green beans",
    "slot": "dinner",
    "status": "proposed"
   },
   {
-   "meal": "Pork fried rice with egg and frozen peas",
-   "slot": "dinner",
-   "status": "proposed"
-  },
-  {
-   "meal": "Pulled pork quesadillas",
+   "meal": "Shakshuka with crusty bread",
    "slot": "dinner",
    "status": "proposed"
   },
@@ -3017,11 +3017,6 @@
    "meal": "Egg, cheese and potato breakfast hash",
    "slot": "dinner",
    "status": "proposed"
-  },
-  {
-   "meal": "Thanksgiving leftovers and pantry, no prep",
-   "slot": "week",
-   "status": "odd week"
   }
  ],
  "rewind": {
