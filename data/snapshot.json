@@ -54,7 +54,8 @@
    "2026-11-22",
    "2026-12-01",
    "2026-12-06",
-   "2026-12-11"
+   "2026-12-11",
+   "2026-12-13"
   ],
   "rows": [
    [
@@ -3128,22 +3129,116 @@
     1.98,
     2,
     0.0
+   ],
+   [
+    20,
+    "Beer",
+    "Beer and wine",
+    13.99,
+    1,
+    1.0
+   ],
+   [
+    20,
+    "Chicken thighs",
+    "Meat and fish",
+    10.12,
+    1,
+    0.0
+   ],
+   [
+    20,
+    "Salmon",
+    "Meat and fish",
+    8.29,
+    1,
+    1.66
+   ],
+   [
+    20,
+    "Sausage",
+    "Meat and fish",
+    3.99,
+    1,
+    2.0
+   ],
+   [
+    20,
+    "Frozen pizza",
+    "Other",
+    6.99,
+    1,
+    3.0
+   ],
+   [
+    20,
+    "Crushed tomatoes",
+    "Pantry",
+    3.98,
+    2,
+    0.0
+   ],
+   [
+    20,
+    "Honey bear 12 oz",
+    "Pantry",
+    5.99,
+    1,
+    1.0
+   ],
+   [
+    20,
+    "Mac and cheese",
+    "Pantry",
+    5.0,
+    4,
+    4.96
+   ],
+   [
+    20,
+    "Soy sauce",
+    "Pantry",
+    8.49,
+    1,
+    0.0
+   ],
+   [
+    20,
+    "Bananas",
+    "Produce",
+    0.57,
+    1,
+    0.0
+   ],
+   [
+    20,
+    "Broccoli",
+    "Produce",
+    9.09,
+    1,
+    0.0
+   ],
+   [
+    20,
+    "Green onions",
+    "Produce",
+    2.5,
+    1,
+    0.0
+   ],
+   [
+    20,
+    "Spinach",
+    "Produce",
+    2.88,
+    1,
+    0.0
    ]
   ]
  },
  "plan": [
   {
-   "meal": "Slow-cooker pulled pork bowls with roasted potatoes and Brussels sprouts",
-   "slot": "batch main",
-   "status": "proposed"
-  },
-  {
-   "meal": "Slow-cooker turkey and white bean chili with salsa verde",
-   "slot": "batch main",
-   "status": "proposed"
-  },
-  {
-   "meal": "Slow-cooker honey-garlic chicken thighs with potatoes and carrots",
+   "meal": "Slow-cooker pork carnitas bowls with roasted potatoes, black beans, salsa verde",
    "slot": "batch main",
    "status": "proposed"
   },
@@ -3163,7 +3258,27 @@
    "status": "proposed"
   },
   {
-   "meal": "Turkey shepherd's pie with carrots and peas, mashed potato top",
+   "meal": "Tuscan sausage, potato and kale soup",
+   "slot": "batch main",
+   "status": "proposed"
+  },
+  {
+   "meal": "Honey-garlic pork tenderloin with roasted potatoes, carrots, Brussels sprouts",
+   "slot": "batch main",
+   "status": "proposed"
+  },
+  {
+   "meal": "Chicken and sausage jambalaya",
+   "slot": "batch main",
+   "status": "proposed"
+  },
+  {
+   "meal": "Chicken pot pie bake with biscuit top",
+   "slot": "batch main",
+   "status": "proposed"
+  },
+  {
+   "meal": "Gochujang pork rice bowls with roasted broccoli and carrots",
    "slot": "batch main",
    "status": "proposed"
   },
@@ -3173,24 +3288,9 @@
    "status": "proposed"
   },
   {
-   "meal": "Greek turkey meatballs with orzo, roasted carrots, tzatziki",
-   "slot": "batch main",
-   "status": "proposed"
-  },
-  {
-   "meal": "Teriyaki pork tenderloin rice bowls with roasted broccoli and carrots",
-   "slot": "batch main",
-   "status": "proposed"
-  },
-  {
-   "meal": "Spaghetti and meatballs in red sauce (pork and turkey meatballs)",
+   "meal": "Velveted chicken and broccoli stir-fry over rice",
    "slot": "batch main",
    "status": "planned"
-  },
-  {
-   "meal": "Salmon with roasted Brussels sprouts and carrots",
-   "slot": "dinner",
-   "status": "proposed"
   },
   {
    "meal": "Sausage gnocchi skillet with spinach",
@@ -3198,12 +3298,22 @@
    "status": "proposed"
   },
   {
-   "meal": "Turkey burgers with portobello caps and corn",
+   "meal": "Quesadillas",
    "slot": "dinner",
    "status": "proposed"
   },
   {
-   "meal": "Pork chops with crispy smashed potatoes and green beans",
+   "meal": "Caprese chicken with pearled couscous",
+   "slot": "dinner",
+   "status": "proposed"
+  },
+  {
+   "meal": "Bacon cream carbonara",
+   "slot": "dinner",
+   "status": "proposed"
+  },
+  {
+   "meal": "Pork fried rice with egg and frozen peas",
    "slot": "dinner",
    "status": "proposed"
   },
@@ -3213,54 +3323,49 @@
    "status": "proposed"
   },
   {
-   "meal": "Egg, cheese and potato breakfast hash",
+   "meal": "Sausage gnocchi skillet with spinach",
+   "slot": "dinner",
+   "status": "planned"
+  },
+  {
+   "meal": "Quesadillas",
+   "slot": "dinner",
+   "status": "planned"
+  },
+  {
+   "meal": "Creamy ham and pea fettuccine",
    "slot": "dinner",
    "status": "proposed"
-  },
-  {
-   "meal": "Salmon with rice and broccoli",
-   "slot": "dinner",
-   "status": "planned"
-  },
-  {
-   "meal": "Pork chops with crispy smashed potatoes and green beans",
-   "slot": "dinner",
-   "status": "planned"
-  },
-  {
-   "meal": "Frozen pizza",
-   "slot": "dinner",
-   "status": "planned"
   }
  ],
  "rewind": {
   "last": "2026-05-03",
   "meal": "Chipotle chicken burrito bowls",
-  "weeks_ago": 31
+  "weeks_ago": 32
  },
  "shelves": {
   "freezer": [
    {
     "cat": "frozen",
-    "cost": 19.98,
+    "cost": 6.99,
     "every": 28,
-    "fresh": 0.95,
+    "fresh": 1.0,
     "ghost": false,
-    "last": "2026-12-06",
+    "last": "2026-12-13",
     "name": "Frozen pizza",
-    "since": "2026-12-06",
+    "since": "2026-12-13",
     "source": "receipt",
     "spot": null,
     "status": "in",
-    "times": 7,
-    "trips": 20,
-    "usual": "7 of 20 trips"
+    "times": 8,
+    "trips": 21,
+    "usual": "8 of 21 trips"
    },
    {
     "cat": "dairy/frozen",
     "cost": 3.49,
     "every": null,
-    "fresh": 0.48,
+    "fresh": 0.47,
     "ghost": false,
     "last": "2026-10-11",
     "name": "Frozen broccoli",
@@ -3269,8 +3374,8 @@
     "spot": null,
     "status": "in",
     "times": 1,
-    "trips": 20,
-    "usual": "1 of 20 trips"
+    "trips": 21,
+    "usual": "1 of 21 trips"
    }
   ],
   "fridge": [
@@ -3282,13 +3387,13 @@
     "ghost": false,
     "last": "2026-12-06",
     "name": "Almond milk",
-    "since": "2026-12-06",
+    "since": "2026-12-13",
     "source": "photo",
     "spot": "door-left-2",
     "status": "in",
     "times": 7,
-    "trips": 20,
-    "usual": "7 of 20 trips"
+    "trips": 21,
+    "usual": "7 of 21 trips"
    },
    {
     "cat": "pantry",
@@ -3303,24 +3408,56 @@
     "spot": "door-right-2",
     "status": "in",
     "times": 1,
-    "trips": 20,
-    "usual": "1 of 20 trips"
+    "trips": 21,
+    "usual": "1 of 21 trips"
    },
    {
     "cat": "alcohol",
-    "cost": 21.99,
+    "cost": 13.99,
     "every": 14,
     "fresh": 1.0,
     "ghost": false,
-    "last": "2026-12-06",
+    "last": "2026-12-13",
     "name": "Beer",
-    "since": "2026-12-06",
+    "since": "2026-12-13",
+    "source": "receipt",
+    "spot": "door-left-2",
+    "status": "in",
+    "times": 15,
+    "trips": 21,
+    "usual": "15 of 21 trips"
+   },
+   {
+    "cat": "",
+    "cost": null,
+    "every": null,
+    "fresh": 1.0,
+    "ghost": false,
+    "last": null,
+    "name": "Beer and seltzer",
+    "since": "2026-12-13",
     "source": "photo",
     "spot": "door-left-2",
     "status": "in",
-    "times": 14,
-    "trips": 20,
-    "usual": "14 of 20 trips"
+    "times": 0,
+    "trips": 21,
+    "usual": "0 of 21 trips"
+   },
+   {
+    "cat": "produce",
+    "cost": 9.09,
+    "every": 21,
+    "fresh": 1.0,
+    "ghost": false,
+    "last": "2026-12-13",
+    "name": "Broccoli",
+    "since": "2026-12-13",
+    "source": "receipt",
+    "spot": null,
+    "status": "in",
+    "times": 7,
+    "trips": 21,
+    "usual": "7 of 21 trips"
    },
    {
     "cat": "dairy",
@@ -3335,8 +3472,8 @@
     "spot": "shelf-2",
     "status": "in",
     "times": 3,
-    "trips": 20,
-    "usual": "3 of 20 trips"
+    "trips": 21,
+    "usual": "3 of 21 trips"
    },
    {
     "cat": "",
@@ -3346,13 +3483,13 @@
     "ghost": false,
     "last": null,
     "name": "Canned cocktails",
-    "since": "2026-12-06",
+    "since": "2026-12-13",
     "source": "photo",
     "spot": "shelf-1",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "produce",
@@ -3367,8 +3504,8 @@
     "spot": "crisper-right",
     "status": "in",
     "times": 3,
-    "trips": 20,
-    "usual": "3 of 20 trips"
+    "trips": 21,
+    "usual": "3 of 21 trips"
    },
    {
     "cat": "",
@@ -3383,8 +3520,8 @@
     "spot": null,
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "",
@@ -3399,24 +3536,24 @@
     "spot": "door-right-1",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "protein",
-    "cost": 14.52,
-    "every": 49,
+    "cost": 10.12,
+    "every": 28,
     "fresh": 1.0,
     "ghost": false,
-    "last": "2026-11-15",
+    "last": "2026-12-13",
     "name": "Chicken thighs",
-    "since": "2026-11-22",
-    "source": "colin, chat",
+    "since": "2026-12-13",
+    "source": "receipt",
     "spot": null,
     "status": "in",
-    "times": 5,
-    "trips": 20,
-    "usual": "5 of 20 trips"
+    "times": 6,
+    "trips": 21,
+    "usual": "6 of 21 trips"
    },
    {
     "cat": "",
@@ -3431,8 +3568,8 @@
     "spot": "door-right-2",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "",
@@ -3447,8 +3584,8 @@
     "spot": "door-left-2",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "",
@@ -3458,13 +3595,13 @@
     "ghost": false,
     "last": null,
     "name": "Cold brew",
-    "since": "2026-12-06",
+    "since": "2026-12-13",
     "source": "photo",
     "spot": "shelf-2",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "",
@@ -3479,8 +3616,8 @@
     "spot": "shelf-2",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "dairy",
@@ -3490,13 +3627,13 @@
     "ghost": false,
     "last": "2026-12-06",
     "name": "Creamer",
-    "since": "2026-12-06",
+    "since": "2026-12-13",
     "source": "photo",
     "spot": "door-left-2",
     "status": "in",
     "times": 5,
-    "trips": 20,
-    "usual": "5 of 20 trips"
+    "trips": 21,
+    "usual": "5 of 21 trips"
    },
    {
     "cat": "beverage",
@@ -3506,13 +3643,29 @@
     "ghost": false,
     "last": "2026-11-15",
     "name": "Diet Coke",
-    "since": "2026-12-06",
+    "since": "2026-12-13",
     "source": "photo",
     "spot": "shelf-3",
     "status": "in",
     "times": 5,
-    "trips": 20,
-    "usual": "5 of 20 trips"
+    "trips": 21,
+    "usual": "5 of 21 trips"
+   },
+   {
+    "cat": "dairy",
+    "cost": 4.99,
+    "every": 140,
+    "fresh": 1.0,
+    "ghost": false,
+    "last": "2026-12-11",
+    "name": "Eggs",
+    "since": "2026-12-13",
+    "source": "photo",
+    "spot": "shelf-1",
+    "status": "in",
+    "times": 3,
+    "trips": 21,
+    "usual": "3 of 21 trips"
    },
    {
     "cat": "pantry",
@@ -3522,13 +3675,13 @@
     "ghost": false,
     "last": "2026-12-06",
     "name": "Flour tortillas",
-    "since": "2026-12-06",
+    "since": "2026-12-13",
     "source": "photo",
     "spot": "drawer",
     "status": "in",
     "times": 9,
-    "trips": 20,
-    "usual": "9 of 20 trips"
+    "trips": 21,
+    "usual": "9 of 21 trips"
    },
    {
     "cat": "",
@@ -3538,13 +3691,45 @@
     "ghost": false,
     "last": null,
     "name": "Gatorade",
-    "since": "2026-12-06",
+    "since": "2026-12-13",
     "source": "photo",
     "spot": "shelf-2",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
+   },
+   {
+    "cat": "",
+    "cost": null,
+    "every": null,
+    "fresh": 1.0,
+    "ghost": false,
+    "last": null,
+    "name": "Grape jelly",
+    "since": "2026-12-13",
+    "source": "photo",
+    "spot": "door-left-2",
+    "status": "in",
+    "times": 0,
+    "trips": 21,
+    "usual": "0 of 21 trips"
+   },
+   {
+    "cat": "produce",
+    "cost": 2.5,
+    "every": 153,
+    "fresh": 1.0,
+    "ghost": false,
+    "last": "2026-12-13",
+    "name": "Green onions",
+    "since": "2026-12-13",
+    "source": "receipt",
+    "spot": null,
+    "status": "in",
+    "times": 3,
+    "trips": 21,
+    "usual": "3 of 21 trips"
    },
    {
     "cat": "",
@@ -3559,8 +3744,24 @@
     "spot": "shelf-2",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
+   },
+   {
+    "cat": "dairy",
+    "cost": 3.99,
+    "every": 21,
+    "fresh": 1.0,
+    "ghost": false,
+    "last": "2026-12-01",
+    "name": "Heavy cream",
+    "since": "2026-12-13",
+    "source": "photo",
+    "spot": "shelf-2",
+    "status": "in",
+    "times": 5,
+    "trips": 21,
+    "usual": "5 of 21 trips"
    },
    {
     "cat": "",
@@ -3575,8 +3776,24 @@
     "spot": "door-right-2",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
+   },
+   {
+    "cat": "",
+    "cost": null,
+    "every": null,
+    "fresh": 1.0,
+    "ghost": false,
+    "last": null,
+    "name": "Hot sauces and asian sauces",
+    "since": "2026-12-13",
+    "source": "photo",
+    "spot": "door-left-2",
+    "status": "in",
+    "times": 0,
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "deli",
@@ -3586,13 +3803,13 @@
     "ghost": false,
     "last": "2026-11-15",
     "name": "Hummus",
-    "since": "2026-11-29",
+    "since": "2026-12-13",
     "source": "photo",
-    "spot": "shelf-1",
+    "spot": "shelf-2",
     "status": "in",
     "times": 3,
-    "trips": 20,
-    "usual": "3 of 20 trips"
+    "trips": 21,
+    "usual": "3 of 21 trips"
    },
    {
     "cat": "",
@@ -3607,8 +3824,8 @@
     "spot": "door-right-2",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "",
@@ -3623,8 +3840,8 @@
     "spot": "door-right-2",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "",
@@ -3639,8 +3856,8 @@
     "spot": "shelf-2",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "",
@@ -3655,8 +3872,24 @@
     "spot": "door-right-2",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
+   },
+   {
+    "cat": "",
+    "cost": null,
+    "every": null,
+    "fresh": 1.0,
+    "ghost": false,
+    "last": null,
+    "name": "Mayo",
+    "since": "2026-12-13",
+    "source": "photo",
+    "spot": "door-left-2",
+    "status": "in",
+    "times": 0,
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "",
@@ -3671,8 +3904,8 @@
     "spot": "door-left-1",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "",
@@ -3687,8 +3920,8 @@
     "spot": "door-left-3",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "",
@@ -3703,8 +3936,24 @@
     "spot": "shelf-3",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
+   },
+   {
+    "cat": "pantry",
+    "cost": 2.79,
+    "every": 21,
+    "fresh": 1.0,
+    "ghost": false,
+    "last": "2026-10-04",
+    "name": "Olives",
+    "since": "2026-12-13",
+    "source": "photo",
+    "spot": "door-left-2",
+    "status": "in",
+    "times": 6,
+    "trips": 21,
+    "usual": "6 of 21 trips"
    },
    {
     "cat": "",
@@ -3719,8 +3968,8 @@
     "spot": "door-right-1",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "",
@@ -3730,13 +3979,29 @@
     "ghost": false,
     "last": null,
     "name": "Ranch",
-    "since": "2026-11-15",
+    "since": "2026-12-13",
     "source": "photo",
-    "spot": "door-right-2",
+    "spot": "door-left-2",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
+   },
+   {
+    "cat": "protein",
+    "cost": 8.29,
+    "every": 36,
+    "fresh": 1.0,
+    "ghost": false,
+    "last": "2026-12-13",
+    "name": "Salmon",
+    "since": "2026-12-13",
+    "source": "receipt",
+    "spot": null,
+    "status": "in",
+    "times": 7,
+    "trips": 21,
+    "usual": "7 of 21 trips"
    },
    {
     "cat": "pantry",
@@ -3751,8 +4016,24 @@
     "spot": "door-right-2",
     "status": "in",
     "times": 5,
-    "trips": 20,
-    "usual": "5 of 20 trips"
+    "trips": 21,
+    "usual": "5 of 21 trips"
+   },
+   {
+    "cat": "protein",
+    "cost": 3.99,
+    "every": 21,
+    "fresh": 1.0,
+    "ghost": false,
+    "last": "2026-12-13",
+    "name": "Sausage",
+    "since": "2026-12-13",
+    "source": "receipt",
+    "spot": null,
+    "status": "in",
+    "times": 6,
+    "trips": 21,
+    "usual": "6 of 21 trips"
    },
    {
     "cat": "",
@@ -3767,8 +4048,8 @@
     "spot": null,
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "",
@@ -3783,8 +4064,8 @@
     "spot": "door-right-3",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "",
@@ -3799,8 +4080,8 @@
     "spot": "shelf-2",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "dairy",
@@ -3815,24 +4096,24 @@
     "spot": "door-right-2",
     "status": "in",
     "times": 1,
-    "trips": 20,
-    "usual": "1 of 20 trips"
+    "trips": 21,
+    "usual": "1 of 21 trips"
    },
    {
     "cat": "pantry",
-    "cost": 4.49,
-    "every": null,
+    "cost": 8.49,
+    "every": 175,
     "fresh": 1.0,
     "ghost": false,
-    "last": "2026-06-21",
+    "last": "2026-12-13",
     "name": "Soy sauce",
-    "since": "2026-11-29",
-    "source": "photo",
+    "since": "2026-12-13",
+    "source": "receipt",
     "spot": "door-right-2",
     "status": "in",
-    "times": 1,
-    "trips": 20,
-    "usual": "1 of 20 trips"
+    "times": 2,
+    "trips": 21,
+    "usual": "2 of 21 trips"
    },
    {
     "cat": "",
@@ -3847,8 +4128,8 @@
     "spot": "door-left-2",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "",
@@ -3863,8 +4144,24 @@
     "spot": "door-left-2",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
+   },
+   {
+    "cat": "produce",
+    "cost": 2.88,
+    "every": 49,
+    "fresh": 1.0,
+    "ghost": false,
+    "last": "2026-12-13",
+    "name": "Spinach",
+    "since": "2026-12-13",
+    "source": "receipt",
+    "spot": null,
+    "status": "in",
+    "times": 5,
+    "trips": 21,
+    "usual": "5 of 21 trips"
    },
    {
     "cat": "",
@@ -3879,8 +4176,8 @@
     "spot": "door-right-2",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "",
@@ -3895,8 +4192,8 @@
     "spot": null,
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "dairy",
@@ -3906,35 +4203,19 @@
     "ghost": false,
     "last": "2026-12-01",
     "name": "Yogurt",
-    "since": "2026-12-06",
+    "since": "2026-12-13",
     "source": "photo",
     "spot": "shelf-2",
     "status": "in",
     "times": 6,
-    "trips": 20,
-    "usual": "6 of 20 trips"
-   },
-   {
-    "cat": "dairy",
-    "cost": 4.99,
-    "every": 140,
-    "fresh": 0.96,
-    "ghost": false,
-    "last": "2026-12-11",
-    "name": "Eggs",
-    "since": "2026-12-11",
-    "source": "receipt",
-    "spot": "shelf-1",
-    "status": "in",
-    "times": 3,
-    "trips": 20,
-    "usual": "3 of 20 trips"
+    "trips": 21,
+    "usual": "6 of 21 trips"
    },
    {
     "cat": "produce",
     "cost": 1.98,
     "every": 14,
-    "fresh": 0.95,
+    "fresh": 0.9,
     "ghost": false,
     "last": "2026-12-11",
     "name": "Lemons",
@@ -3943,14 +4224,14 @@
     "spot": null,
     "status": "in",
     "times": 11,
-    "trips": 20,
-    "usual": "11 of 20 trips"
+    "trips": 21,
+    "usual": "11 of 21 trips"
    },
    {
     "cat": "dairy",
     "cost": 2.99,
     "every": 14,
-    "fresh": 0.8,
+    "fresh": 0.77,
     "ghost": false,
     "last": "2026-12-06",
     "name": "Cheese",
@@ -3959,14 +4240,14 @@
     "spot": "crisper-left",
     "status": "in",
     "times": 12,
-    "trips": 20,
-    "usual": "12 of 20 trips"
+    "trips": 21,
+    "usual": "12 of 21 trips"
    },
    {
     "cat": "pantry",
     "cost": 6.49,
     "every": null,
-    "fresh": 0.8,
+    "fresh": 0.77,
     "ghost": false,
     "last": "2026-12-06",
     "name": "Mayonnaise",
@@ -3975,14 +4256,14 @@
     "spot": "door-right-2",
     "status": "in",
     "times": 1,
-    "trips": 20,
-    "usual": "1 of 20 trips"
+    "trips": 21,
+    "usual": "1 of 21 trips"
    },
    {
     "cat": "dairy",
     "cost": 5.99,
     "every": null,
-    "fresh": 0.71,
+    "fresh": 0.67,
     "ghost": false,
     "last": "2026-12-06",
     "name": "Parmesan cheese",
@@ -3991,56 +4272,24 @@
     "spot": null,
     "status": "in",
     "times": 1,
-    "trips": 20,
-    "usual": "1 of 20 trips"
+    "trips": 21,
+    "usual": "1 of 21 trips"
    },
    {
-    "cat": "dairy",
-    "cost": 3.99,
-    "every": 21,
-    "fresh": 0.21,
+    "cat": "",
+    "cost": null,
+    "every": null,
+    "fresh": 0.3,
     "ghost": false,
-    "last": "2026-12-01",
-    "name": "Heavy cream",
-    "since": "2026-12-01",
-    "source": "receipt",
-    "spot": null,
+    "last": null,
+    "name": "Peppers",
+    "since": "2026-12-13",
+    "source": "photo",
+    "spot": "crisper-left",
     "status": "low",
-    "times": 5,
-    "trips": 20,
-    "usual": "5 of 20 trips"
-   },
-   {
-    "cat": "produce",
-    "cost": 2.45,
-    "every": 21,
-    "fresh": 0.14,
-    "ghost": false,
-    "last": "2026-12-06",
-    "name": "Broccoli",
-    "since": "2026-12-06",
-    "source": "receipt",
-    "spot": null,
-    "status": "low",
-    "times": 6,
-    "trips": 20,
-    "usual": "6 of 20 trips"
-   },
-   {
-    "cat": "produce",
-    "cost": 1.98,
-    "every": 49,
-    "fresh": 0.05,
-    "ghost": false,
-    "last": "2026-11-22",
-    "name": "Limes",
-    "since": "2026-11-22",
-    "source": "receipt",
-    "spot": null,
-    "status": "low",
-    "times": 4,
-    "trips": 20,
-    "usual": "4 of 20 trips"
+    "times": 0,
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "produce",
@@ -4055,8 +4304,8 @@
     "spot": null,
     "status": "out",
     "times": 6,
-    "trips": 20,
-    "usual": "6 of 20 trips"
+    "trips": 21,
+    "usual": "6 of 21 trips"
    },
    {
     "cat": "protein",
@@ -4071,8 +4320,8 @@
     "spot": null,
     "status": "out",
     "times": 10,
-    "trips": 20,
-    "usual": "10 of 20 trips"
+    "trips": 21,
+    "usual": "10 of 21 trips"
    },
    {
     "cat": "deli",
@@ -4087,8 +4336,8 @@
     "spot": null,
     "status": "out",
     "times": 3,
-    "trips": 20,
-    "usual": "3 of 20 trips"
+    "trips": 21,
+    "usual": "3 of 21 trips"
    },
    {
     "cat": "produce",
@@ -4103,8 +4352,8 @@
     "spot": null,
     "status": "out",
     "times": 6,
-    "trips": 20,
-    "usual": "6 of 20 trips"
+    "trips": 21,
+    "usual": "6 of 21 trips"
    },
    {
     "cat": "protein",
@@ -4119,59 +4368,75 @@
     "spot": null,
     "status": "out",
     "times": 6,
-    "trips": 20,
-    "usual": "6 of 20 trips"
-   },
-   {
-    "cat": "protein",
-    "cost": 8.27,
-    "every": 36,
-    "fresh": 0.0,
-    "ghost": true,
-    "last": "2026-12-06",
-    "name": "Salmon",
-    "since": "2026-12-06",
-    "source": "receipt",
-    "spot": null,
-    "status": "out",
-    "times": 6,
-    "trips": 20,
-    "usual": "6 of 20 trips"
-   },
-   {
-    "cat": "protein",
-    "cost": 5.49,
-    "every": 56,
-    "fresh": 0.0,
-    "ghost": true,
-    "last": "2026-12-01",
-    "name": "Sausage",
-    "since": "2026-12-01",
-    "source": "receipt",
-    "spot": null,
-    "status": "out",
-    "times": 5,
-    "trips": 20,
-    "usual": "5 of 20 trips"
+    "trips": 21,
+    "usual": "6 of 21 trips"
    },
    {
     "cat": "produce",
-    "cost": 2.99,
+    "cost": 1.98,
     "every": 49,
     "fresh": 0.0,
     "ghost": true,
     "last": "2026-11-22",
-    "name": "Spinach",
+    "name": "Limes",
     "since": "2026-11-22",
     "source": "receipt",
     "spot": null,
     "status": "out",
     "times": 4,
-    "trips": 20,
-    "usual": "4 of 20 trips"
+    "trips": 21,
+    "usual": "4 of 21 trips"
+   },
+   {
+    "cat": "dairy",
+    "cost": 7.49,
+    "every": 63,
+    "fresh": 0.0,
+    "ghost": true,
+    "last": "2026-11-21",
+    "name": "Mozzarella",
+    "since": "2026-11-21",
+    "source": "receipt",
+    "spot": null,
+    "status": "out",
+    "times": 3,
+    "trips": 21,
+    "usual": "3 of 21 trips"
+   },
+   {
+    "cat": "dairy",
+    "cost": 5.99,
+    "every": 105,
+    "fresh": 0.0,
+    "ghost": true,
+    "last": "2026-11-22",
+    "name": "Vanilla almond milk",
+    "since": "2026-11-22",
+    "source": "receipt",
+    "spot": null,
+    "status": "out",
+    "times": 3,
+    "trips": 21,
+    "usual": "3 of 21 trips"
    }
   ],
   "pantry": [
+   {
+    "cat": "produce",
+    "cost": 0.57,
+    "every": 35,
+    "fresh": 1.0,
+    "ghost": false,
+    "last": "2026-12-13",
+    "name": "Bananas",
+    "since": "2026-12-13",
+    "source": "receipt",
+    "spot": null,
+    "status": "in",
+    "times": 7,
+    "trips": 21,
+    "usual": "7 of 21 trips"
+   },
    {
     "cat": "pantry",
     "cost": 5.99,
@@ -4185,8 +4450,8 @@
     "spot": "shelf-1",
     "status": "in",
     "times": 5,
-    "trips": 20,
-    "usual": "5 of 20 trips"
+    "trips": 21,
+    "usual": "5 of 21 trips"
    },
    {
     "cat": "deli",
@@ -4201,8 +4466,8 @@
     "spot": "shelf-1",
     "status": "in",
     "times": 5,
-    "trips": 20,
-    "usual": "5 of 20 trips"
+    "trips": 21,
+    "usual": "5 of 21 trips"
    },
    {
     "cat": "",
@@ -4217,8 +4482,8 @@
     "spot": "shelf-3",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "pantry",
@@ -4233,8 +4498,8 @@
     "spot": "shelf-3",
     "status": "in",
     "times": 3,
-    "trips": 20,
-    "usual": "3 of 20 trips"
+    "trips": 21,
+    "usual": "3 of 21 trips"
    },
    {
     "cat": "",
@@ -4249,8 +4514,24 @@
     "spot": "shelf-2",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
+   },
+   {
+    "cat": "pantry",
+    "cost": 3.98,
+    "every": 28,
+    "fresh": 1.0,
+    "ghost": false,
+    "last": "2026-12-13",
+    "name": "Crushed tomatoes",
+    "since": "2026-12-13",
+    "source": "receipt",
+    "spot": "shelf-3",
+    "status": "in",
+    "times": 4,
+    "trips": 21,
+    "usual": "4 of 21 trips"
    },
    {
     "cat": "",
@@ -4265,8 +4546,8 @@
     "spot": "shelf-4",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "produce",
@@ -4281,8 +4562,40 @@
     "spot": null,
     "status": "in",
     "times": 2,
-    "trips": 20,
-    "usual": "2 of 20 trips"
+    "trips": 21,
+    "usual": "2 of 21 trips"
+   },
+   {
+    "cat": "pantry",
+    "cost": 5.99,
+    "every": null,
+    "fresh": 1.0,
+    "ghost": false,
+    "last": "2026-12-13",
+    "name": "Honey bear 12 oz",
+    "since": "2026-12-13",
+    "source": "receipt",
+    "spot": null,
+    "status": "in",
+    "times": 1,
+    "trips": 21,
+    "usual": "1 of 21 trips"
+   },
+   {
+    "cat": "pantry",
+    "cost": 5.0,
+    "every": null,
+    "fresh": 1.0,
+    "ghost": false,
+    "last": "2026-12-13",
+    "name": "Mac and cheese",
+    "since": "2026-12-13",
+    "source": "receipt",
+    "spot": null,
+    "status": "in",
+    "times": 1,
+    "trips": 21,
+    "usual": "1 of 21 trips"
    },
    {
     "cat": "pantry",
@@ -4297,8 +4610,8 @@
     "spot": "shelf-4",
     "status": "in",
     "times": 1,
-    "trips": 20,
-    "usual": "1 of 20 trips"
+    "trips": 21,
+    "usual": "1 of 21 trips"
    },
    {
     "cat": "pantry",
@@ -4313,8 +4626,8 @@
     "spot": "shelf-4",
     "status": "in",
     "times": 2,
-    "trips": 20,
-    "usual": "2 of 20 trips"
+    "trips": 21,
+    "usual": "2 of 21 trips"
    },
    {
     "cat": "pantry",
@@ -4329,8 +4642,8 @@
     "spot": "shelf-1",
     "status": "in",
     "times": 4,
-    "trips": 20,
-    "usual": "4 of 20 trips"
+    "trips": 21,
+    "usual": "4 of 21 trips"
    },
    {
     "cat": "",
@@ -4345,8 +4658,8 @@
     "spot": "shelf-2",
     "status": "in",
     "times": 0,
-    "trips": 20,
-    "usual": "0 of 20 trips"
+    "trips": 21,
+    "usual": "0 of 21 trips"
    },
    {
     "cat": "produce",
@@ -4361,56 +4674,8 @@
     "spot": "shelf-3",
     "status": "in",
     "times": 4,
-    "trips": 20,
-    "usual": "4 of 20 trips"
-   },
-   {
-    "cat": "pantry",
-    "cost": 3.98,
-    "every": 56,
-    "fresh": 0.98,
-    "ghost": false,
-    "last": "2026-12-06",
-    "name": "Crushed tomatoes",
-    "since": "2026-12-06",
-    "source": "receipt",
-    "spot": "shelf-3",
-    "status": "in",
-    "times": 3,
-    "trips": 20,
-    "usual": "3 of 20 trips"
-   },
-   {
-    "cat": "pantry",
-    "cost": 2.49,
-    "every": null,
-    "fresh": 0.97,
-    "ghost": false,
-    "last": "2026-12-06",
-    "name": "Bread crumbs",
-    "since": "2026-12-06",
-    "source": "receipt",
-    "spot": "shelf-4",
-    "status": "in",
-    "times": 1,
-    "trips": 20,
-    "usual": "1 of 20 trips"
-   },
-   {
-    "cat": "pantry",
-    "cost": 19.99,
-    "every": 147,
-    "fresh": 0.97,
-    "ghost": false,
-    "last": "2026-12-06",
-    "name": "Olive oil",
-    "since": "2026-12-06",
-    "source": "receipt",
-    "spot": "shelf-3",
-    "status": "in",
-    "times": 3,
-    "trips": 20,
-    "usual": "3 of 20 trips"
+    "trips": 21,
+    "usual": "4 of 21 trips"
    },
    {
     "cat": "pantry",
@@ -4425,14 +4690,46 @@
     "spot": "shelf-3",
     "status": "in",
     "times": 12,
-    "trips": 20,
-    "usual": "12 of 20 trips"
+    "trips": 21,
+    "usual": "12 of 21 trips"
+   },
+   {
+    "cat": "pantry",
+    "cost": 2.49,
+    "every": null,
+    "fresh": 0.96,
+    "ghost": false,
+    "last": "2026-12-06",
+    "name": "Bread crumbs",
+    "since": "2026-12-06",
+    "source": "receipt",
+    "spot": "shelf-4",
+    "status": "in",
+    "times": 1,
+    "trips": 21,
+    "usual": "1 of 21 trips"
+   },
+   {
+    "cat": "pantry",
+    "cost": 19.99,
+    "every": 147,
+    "fresh": 0.96,
+    "ghost": false,
+    "last": "2026-12-06",
+    "name": "Olive oil",
+    "since": "2026-12-06",
+    "source": "receipt",
+    "spot": "shelf-3",
+    "status": "in",
+    "times": 3,
+    "trips": 21,
+    "usual": "3 of 21 trips"
    },
    {
     "cat": "pantry",
     "cost": 2.5,
     "every": 98,
-    "fresh": 0.93,
+    "fresh": 0.92,
     "ghost": false,
     "last": "2026-12-06",
     "name": "Gnocchi",
@@ -4441,30 +4738,14 @@
     "spot": null,
     "status": "in",
     "times": 3,
-    "trips": 20,
-    "usual": "3 of 20 trips"
-   },
-   {
-    "cat": "bakery",
-    "cost": 2.49,
-    "every": null,
-    "fresh": 0.86,
-    "ghost": false,
-    "last": "2026-12-11",
-    "name": "English muffins",
-    "since": "2026-12-11",
-    "source": "receipt",
-    "spot": null,
-    "status": "in",
-    "times": 1,
-    "trips": 20,
-    "usual": "1 of 20 trips"
+    "trips": 21,
+    "usual": "3 of 21 trips"
    },
    {
     "cat": "pantry",
     "cost": 2.5,
     "every": 14,
-    "fresh": 0.8,
+    "fresh": 0.77,
     "ghost": false,
     "last": "2026-12-06",
     "name": "Fettuccine",
@@ -4473,14 +4754,14 @@
     "spot": null,
     "status": "in",
     "times": 2,
-    "trips": 20,
-    "usual": "2 of 20 trips"
+    "trips": 21,
+    "usual": "2 of 21 trips"
    },
    {
     "cat": "produce",
     "cost": 3.08,
     "every": 21,
-    "fresh": 0.8,
+    "fresh": 0.77,
     "ghost": false,
     "last": "2026-12-06",
     "name": "Onions",
@@ -4489,14 +4770,14 @@
     "spot": null,
     "status": "in",
     "times": 10,
-    "trips": 20,
-    "usual": "10 of 20 trips"
+    "trips": 21,
+    "usual": "10 of 21 trips"
    },
    {
     "cat": "pantry",
     "cost": 4.49,
     "every": null,
-    "fresh": 0.8,
+    "fresh": 0.77,
     "ghost": false,
     "last": "2026-12-06",
     "name": "Tomato paste tube",
@@ -4505,14 +4786,30 @@
     "spot": null,
     "status": "in",
     "times": 1,
-    "trips": 20,
-    "usual": "1 of 20 trips"
+    "trips": 21,
+    "usual": "1 of 21 trips"
+   },
+   {
+    "cat": "bakery",
+    "cost": 2.49,
+    "every": null,
+    "fresh": 0.71,
+    "ghost": false,
+    "last": "2026-12-11",
+    "name": "English muffins",
+    "since": "2026-12-11",
+    "source": "receipt",
+    "spot": null,
+    "status": "in",
+    "times": 1,
+    "trips": 21,
+    "usual": "1 of 21 trips"
    },
    {
     "cat": "beverage",
     "cost": 19.99,
     "every": null,
-    "fresh": 0.63,
+    "fresh": 0.6,
     "ghost": false,
     "last": "2026-12-01",
     "name": "Folgers coffee",
@@ -4521,30 +4818,14 @@
     "spot": null,
     "status": "in",
     "times": 1,
-    "trips": 20,
-    "usual": "1 of 20 trips"
-   },
-   {
-    "cat": "pantry",
-    "cost": 2.79,
-    "every": 21,
-    "fresh": 0.62,
-    "ghost": false,
-    "last": "2026-10-04",
-    "name": "Olives",
-    "since": "2026-10-04",
-    "source": "receipt",
-    "spot": null,
-    "status": "in",
-    "times": 6,
-    "trips": 20,
-    "usual": "6 of 20 trips"
+    "trips": 21,
+    "usual": "1 of 21 trips"
    },
    {
     "cat": "pantry",
     "cost": 3.99,
     "every": null,
-    "fresh": 0.33,
+    "fresh": 0.3,
     "ghost": false,
     "last": "2026-11-22",
     "name": "Lee kum kee sauce",
@@ -4553,14 +4834,14 @@
     "spot": null,
     "status": "in",
     "times": 1,
-    "trips": 20,
-    "usual": "1 of 20 trips"
+    "trips": 21,
+    "usual": "1 of 21 trips"
    },
    {
     "cat": "beverage",
     "cost": 7.99,
     "every": null,
-    "fresh": 0.33,
+    "fresh": 0.3,
     "ghost": false,
     "last": "2026-11-22",
     "name": "Peet's crema scura coffee pods",
@@ -4569,14 +4850,14 @@
     "spot": null,
     "status": "in",
     "times": 1,
-    "trips": 20,
-    "usual": "1 of 20 trips"
+    "trips": 21,
+    "usual": "1 of 21 trips"
    },
    {
     "cat": "beverage",
     "cost": 7.99,
     "every": null,
-    "fresh": 0.33,
+    "fresh": 0.3,
     "ghost": false,
     "last": "2026-11-22",
     "name": "Peet's ricchezza coffee pods",
@@ -4585,14 +4866,14 @@
     "spot": null,
     "status": "in",
     "times": 1,
-    "trips": 20,
-    "usual": "1 of 20 trips"
+    "trips": 21,
+    "usual": "1 of 21 trips"
    },
    {
     "cat": "pantry",
     "cost": 2.49,
     "every": null,
-    "fresh": 0.33,
+    "fresh": 0.3,
     "ghost": false,
     "last": "2026-11-22",
     "name": "Tomato soup",
@@ -4601,14 +4882,14 @@
     "spot": null,
     "status": "in",
     "times": 1,
-    "trips": 20,
-    "usual": "1 of 20 trips"
+    "trips": 21,
+    "usual": "1 of 21 trips"
    },
    {
     "cat": "pantry",
     "cost": 5.99,
     "every": null,
-    "fresh": 0.3,
+    "fresh": 0.27,
     "ghost": false,
     "last": "2026-11-21",
     "name": "Dijon mustard",
@@ -4617,14 +4898,14 @@
     "spot": null,
     "status": "in",
     "times": 1,
-    "trips": 20,
-    "usual": "1 of 20 trips"
+    "trips": 21,
+    "usual": "1 of 21 trips"
    },
    {
     "cat": "pantry",
     "cost": 4.99,
     "every": null,
-    "fresh": 0.3,
+    "fresh": 0.27,
     "ghost": false,
     "last": "2026-11-21",
     "name": "Organic paprika",
@@ -4633,14 +4914,14 @@
     "spot": null,
     "status": "in",
     "times": 1,
-    "trips": 20,
-    "usual": "1 of 20 trips"
+    "trips": 21,
+    "usual": "1 of 21 trips"
    },
    {
     "cat": "pantry",
     "cost": 2.49,
     "every": null,
-    "fresh": 0.1,
+    "fresh": 0.07,
     "ghost": false,
     "last": "2026-11-15",
     "name": "Apple cider vinegar",
@@ -4649,14 +4930,14 @@
     "spot": null,
     "status": "low",
     "times": 1,
-    "trips": 20,
-    "usual": "1 of 20 trips"
+    "trips": 21,
+    "usual": "1 of 21 trips"
    },
    {
     "cat": "pantry",
     "cost": 8.49,
     "every": null,
-    "fresh": 0.1,
+    "fresh": 0.07,
     "ghost": false,
     "last": "2026-11-15",
     "name": "Chicken bouillon",
@@ -4665,24 +4946,8 @@
     "spot": null,
     "status": "low",
     "times": 1,
-    "trips": 20,
-    "usual": "1 of 20 trips"
-   },
-   {
-    "cat": "produce",
-    "cost": 6.99,
-    "every": 21,
-    "fresh": 0.05,
-    "ghost": false,
-    "last": "2026-11-22",
-    "name": "Potatoes",
-    "since": "2026-11-22",
-    "source": "receipt",
-    "spot": "shelf-4",
-    "status": "low",
-    "times": 6,
-    "trips": 20,
-    "usual": "6 of 20 trips"
+    "trips": 21,
+    "usual": "1 of 21 trips"
    },
    {
     "cat": "produce",
@@ -4697,24 +4962,8 @@
     "spot": null,
     "status": "out",
     "times": 3,
-    "trips": 20,
-    "usual": "3 of 20 trips"
-   },
-   {
-    "cat": "produce",
-    "cost": 0.49,
-    "every": 21,
-    "fresh": 0.0,
-    "ghost": true,
-    "last": "2026-11-08",
-    "name": "Bananas",
-    "since": "2026-11-08",
-    "source": "receipt",
-    "spot": null,
-    "status": "out",
-    "times": 6,
-    "trips": 20,
-    "usual": "6 of 20 trips"
+    "trips": 21,
+    "usual": "3 of 21 trips"
    },
    {
     "cat": "bakery",
@@ -4729,8 +4978,8 @@
     "spot": "shelf-3",
     "status": "out",
     "times": 7,
-    "trips": 20,
-    "usual": "7 of 20 trips"
+    "trips": 21,
+    "usual": "7 of 21 trips"
    },
    {
     "cat": "bakery",
@@ -4745,8 +4994,24 @@
     "spot": null,
     "status": "out",
     "times": 3,
-    "trips": 20,
-    "usual": "3 of 20 trips"
+    "trips": 21,
+    "usual": "3 of 21 trips"
+   },
+   {
+    "cat": "produce",
+    "cost": 6.99,
+    "every": 21,
+    "fresh": 0.0,
+    "ghost": true,
+    "last": "2026-11-22",
+    "name": "Potatoes",
+    "since": "2026-11-22",
+    "source": "receipt",
+    "spot": "shelf-4",
+    "status": "out",
+    "times": 6,
+    "trips": 21,
+    "usual": "6 of 21 trips"
    },
    {
     "cat": "produce",
@@ -4761,8 +5026,8 @@
     "spot": null,
     "status": "out",
     "times": 3,
-    "trips": 20,
-    "usual": "3 of 20 trips"
+    "trips": 21,
+    "usual": "3 of 21 trips"
    },
    {
     "cat": "pantry",
@@ -4777,8 +5042,8 @@
     "spot": null,
     "status": "out",
     "times": 3,
-    "trips": 20,
-    "usual": "3 of 20 trips"
+    "trips": 21,
+    "usual": "3 of 21 trips"
    },
    {
     "cat": "pantry",
@@ -4793,22 +5058,16 @@
     "spot": null,
     "status": "out",
     "times": 3,
-    "trips": 20,
-    "usual": "3 of 20 trips"
+    "trips": 21,
+    "usual": "3 of 21 trips"
    }
   ]
  },
  "spend": {
-  "avg": 109.19,
+  "avg": 111.85,
   "flowers_ytd": 183.34,
-  "this_week": 154.47,
+  "this_week": 81.88,
   "weeks": [
-   {
-    "flowers": 0,
-    "groceries": 0,
-    "shopped": false,
-    "week": "2026-08-23"
-   },
    {
     "flowers": 0.0,
     "groceries": 64.04,
@@ -4898,17 +5157,23 @@
     "groceries": 154.47,
     "shopped": true,
     "week": "2026-12-06"
+   },
+   {
+    "flowers": 0.0,
+    "groceries": 81.88,
+    "shopped": true,
+    "week": "2026-12-13"
    }
   ],
-  "ytd": 1901.45
+  "ytd": 1983.33
  },
  "streak": {
-  "best": 5,
-  "current": 5,
+  "best": 6,
+  "current": 6,
   "recent": [
+   false,
+   false,
    true,
-   false,
-   false,
    true,
    true,
    true,
@@ -4917,5 +5182,5 @@
   ],
   "shopped_this_week": true
  },
- "today": "2026-12-12"
+ "today": "2026-12-13"
 }
