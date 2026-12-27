@@ -3359,12 +3359,12 @@
  },
  "plan": [
   {
-   "meal": "Ham, white bean and potato soup with kale",
+   "meal": "Pork chile verde stew with potatoes",
    "slot": "batch main",
    "status": "proposed"
   },
   {
-   "meal": "Pork chile verde stew with potatoes",
+   "meal": "Ham, white bean and potato soup with kale",
    "slot": "batch main",
    "status": "proposed"
   },
@@ -3374,17 +3374,7 @@
    "status": "proposed"
   },
   {
-   "meal": "Turkey shepherd's pie with carrots and peas, mashed potato top",
-   "slot": "batch main",
-   "status": "proposed"
-  },
-  {
-   "meal": "Turkey and sweet potato chili with black beans",
-   "slot": "batch main",
-   "status": "proposed"
-  },
-  {
-   "meal": "Greek turkey meatballs with orzo, roasted carrots, tzatziki",
+   "meal": "Chipotle-style chicken burrito bowls",
    "slot": "batch main",
    "status": "proposed"
   },
@@ -3399,12 +3389,22 @@
    "status": "proposed"
   },
   {
-   "meal": "Chipotle-style chicken burrito bowls",
+   "meal": "Yogurt-marinated chicken over hummus with roasted carrots and Brussels sprouts",
    "slot": "batch main",
    "status": "proposed"
   },
   {
-   "meal": "Yogurt-marinated chicken over hummus with roasted carrots and Brussels sprouts",
+   "meal": "Turkey and black bean enchilada bake with salsa verde",
+   "slot": "batch main",
+   "status": "proposed"
+  },
+  {
+   "meal": "Sausage, egg and potato breakfast burritos, frozen",
+   "slot": "batch main",
+   "status": "proposed"
+  },
+  {
+   "meal": "Turkey shepherd's pie with carrots and peas",
    "slot": "batch main",
    "status": "proposed"
   },
@@ -3414,7 +3414,17 @@
    "status": "proposed"
   },
   {
+   "meal": "Fried rice with ham, egg and peas",
+   "slot": "dinner",
+   "status": "proposed"
+  },
+  {
    "meal": "Pork chops with crispy smashed potatoes and green beans",
+   "slot": "dinner",
+   "status": "proposed"
+  },
+  {
+   "meal": "Salmon with roasted Brussels sprouts and carrots",
    "slot": "dinner",
    "status": "proposed"
   },
@@ -3424,24 +3434,9 @@
    "status": "proposed"
   },
   {
-   "meal": "Ham, cheese and potato frittata",
+   "meal": "Fridge clean-out night before New York",
    "slot": "dinner",
    "status": "proposed"
-  },
-  {
-   "meal": "Fried rice with ham, egg and peas",
-   "slot": "dinner",
-   "status": "proposed"
-  },
-  {
-   "meal": "Kraft mac and DiGiorno pizza night",
-   "slot": "dinner",
-   "status": "proposed"
-  },
-  {
-   "meal": "No meal prep this week",
-   "slot": "week",
-   "status": "skipped"
   }
  ],
  "rewind": {
